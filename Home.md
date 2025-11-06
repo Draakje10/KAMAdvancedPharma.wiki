@@ -6,10 +6,10 @@ This wiki provides detailed information about the pharmacy system, medication ef
 
 ## 📘 Pages
 
-- **[Pharmacy Effects](Pharmacy Effects)**  
+- **[Pharmacy Effects](Pharmacy Effects.md)**  
   Detailed table describing each drug, its dose limits, effects, and unique behaviors.
 
-- **[Addon Settings](Addon Settings)**  
+- **[Addon Settings](Addon Settings.md)**  
   Configuration variables available in the addon, including sliders, checkboxes, and permissions by role.
 
 ---
