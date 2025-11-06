@@ -1,5 +1,3 @@
-## Addon settings
-
 | Class | Name | Type | Description |
 |-------|------|------|-------------|
 | kap_pharma_enable_cannabis_gummies | Enable Cannabis Gummies | Checkbox | Enables or disables cannabis gummies. Item still exists but can’t be used. |
