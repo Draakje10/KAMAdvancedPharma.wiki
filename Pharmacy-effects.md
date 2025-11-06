@@ -1,4 +1,3 @@
-## Pharmacy effects
 
 | Name | Pain Sup. | Max Dose | Max Dose Dev. | Time in Body | Action | Affects | Description |
 |------|-----------|----------|----------------|---------------|--------|---------|-------------|
