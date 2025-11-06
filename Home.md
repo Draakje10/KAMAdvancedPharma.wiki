@@ -1,5 +1,3 @@
-# KAP – KAM Advanced Pharmacy Wiki
-
 Welcome to the **official KAP – KAM Advanced Pharmacy** wiki.
 
 This wiki provides detailed information about the pharmacy system, medication effects, addon configuration settings, and how each drug influences player vitals and gameplay balance.
